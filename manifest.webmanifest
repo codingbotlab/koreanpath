@@ -1,0 +1,19 @@
+{
+  "name": "KoreanPath – कोरियन सीखें",
+  "short_name": "KoreanPath",
+  "description": "हिंदी में Korean भाषा सीखें",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#7357d9",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
